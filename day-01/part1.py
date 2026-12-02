@@ -11,4 +11,4 @@ answer = 1
 for number, frequency in top_three:
     answer = answer * number
 
-print(answer)
+print(answer) #top 3 most common numbers
